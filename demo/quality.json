@@ -1,0 +1,21 @@
+{
+ "max_validations_per_job": 10,
+ "requirements": [
+  {
+   "name": "Base rectangle",
+   "is_base": true,
+   "annotation_type": "rectangle",
+   "metric": "accuracy",
+   "required_score": 0.8,
+   "filter": ""
+  },
+  {
+   "name": "PPE: find every hard hat and vest",
+   "is_base": false,
+   "annotation_type": "rectangle",
+   "metric": "recall",
+   "required_score": 0.9,
+   "filter": "{\"in\":[{\"var\":\"shape.label\"},[\"hard_hat\",\"safety_vest\"]]}"
+  }
+ ]
+}
